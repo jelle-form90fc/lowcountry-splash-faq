@@ -44,8 +44,8 @@
     "category": "spectators",
     "popRank": 6,
     "question": "Where can my family watch the race?",
-    "answer": "There are several great viewing spots: at Hobcaw Yacht Club to see the 2.4-mile launch, the fishing bridge at the base of the Ravenel Bridge to watch swimmers pass under, and the deck of the USS Yorktown aircraft carrier. To view from the Yorktown, you'll need to purchase a pass — these can be bought through the registration site.",
-    "keywords": "watch spectator family finish viewing see cheer where spectators"
+    "answer": "There are several great viewing spots: at Hobcaw Yacht Club to see the 2.4-mile launch, the fishing bridge at the base of the Ravenel Bridge to watch swimmers pass under, and the deck of the USS Yorktown aircraft carrier. To view from the Yorktown, you'll need to purchase a pass — these can be bought through the registration site. Afterward, everyone's welcome at the after party — it's outdoors in the parking lot at 1341 Old Georgetown Rd, so families and spectators can join the celebration.",
+    "keywords": "watch spectator family finish viewing see cheer where spectators after party afterparty outside outdoors indoor inside parking lot 1341 old georgetown celebration tent"
   },
   {
     "id": "results-when",
@@ -393,6 +393,13 @@
     "keywords": "family kids children good fun friendly bring"
   },
   {
+    "id": "facilities",
+    "category": "spectators",
+    "question": "Are there restrooms and food on site?",
+    "answer": "Food and refreshments are at the after party, which is outdoors in the parking lot at 1341 Old Georgetown Rd — not inside the building. Everyone's welcome, including families and spectators. Restrooms are available at {the finish area}.",
+    "keywords": "restroom bathroom toilet food eat drink snacks facilities after party afterparty outside outdoors indoor inside parking lot 1341 old georgetown celebration tent"
+  },
+  {
     "id": "timing",
     "category": "results",
     "question": "How is the swim timed?",
@@ -438,8 +445,8 @@
     "id": "entry-includes",
     "category": "registration",
     "question": "What's included with registration?",
-    "answer": "Your registration fee includes a t-shirt, drawstring bag, swim cap, entry to the after party, and eligibility for awards.",
-    "keywords": "included what do i get t-shirt shirt swag finisher"
+    "answer": "Your registration fee includes a t-shirt, drawstring bag, swim cap, eligibility for awards, and the after party — held outdoors in the parking lot at 1341 Old Georgetown Rd (not inside), open to everyone.",
+    "keywords": "included what do i get t-shirt shirt swag finisher after party afterparty outside outdoors indoor inside parking lot 1341 old georgetown celebration tent"
   },
   {
     "id": "towel",
@@ -543,8 +550,8 @@
     "id": "after-party-location",
     "category": "raceday",
     "question": "Where is the after party?",
-    "answer": "1341 Old Georgetown Rd, Mt. Pleasant. Starts at 9:30 AM. Awards, food, and stories.",
-    "keywords": "after party location party where awards where post race food"
+    "answer": "The after party is outdoors — in the parking lot at 1341 Old Georgetown Rd, Mt. Pleasant, not inside the building. Everyone's welcome, including families and spectators. It starts at 9:30 AM with awards, food, and stories.",
+    "keywords": "after party afterparty location party where awards where post race food outside outdoors indoor inside parking lot 1341 old georgetown celebration tent"
   },
   {
     "id": "cancelled-history",
