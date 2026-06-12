@@ -393,13 +393,6 @@
     "keywords": "family kids children good fun friendly bring"
   },
   {
-    "id": "facilities",
-    "category": "spectators",
-    "question": "Are there restrooms and food on site?",
-    "answer": "Food and refreshments are at the after party, which is outdoors in the parking lot at 1341 Old Georgetown Rd — not inside the building. Everyone's welcome, including families and spectators. Restrooms are available at {the finish area}.",
-    "keywords": "restroom bathroom toilet food eat drink snacks facilities after party afterparty outside outdoors indoor inside parking lot 1341 old georgetown celebration tent"
-  },
-  {
     "id": "timing",
     "category": "results",
     "question": "How is the swim timed?",
