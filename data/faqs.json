@@ -1,0 +1,570 @@
+[
+  {
+    "id": "start-time",
+    "category": "raceday",
+    "popRank": 1,
+    "question": "What time does the swim start?",
+    "answer": "The 6-mile swim starts at 7:30 AM EDT and the 2.4-mile swim starts at 7:50 AM EDT. Check-in opens at 6:00 AM for the 6-mile and 6:20 AM for the 2.4-mile.",
+    "keywords": "start time when begin wave morning early schedule what time"
+  },
+  {
+    "id": "parking",
+    "category": "raceday",
+    "popRank": 2,
+    "question": "Where do I park on race day?",
+    "answer": "Park at Patriots Point — this is where you'll finish the race, so your car will be waiting for you. There is a parking fee per car managed by Palmetto Parking. There is NO parking available at either start location (Hobcaw Yacht Club or Daniel Island) — vehicles will be turned away.",
+    "keywords": "park parking car lot drive where leave patriots point"
+  },
+  {
+    "id": "what-to-bring",
+    "category": "raceday",
+    "popRank": 3,
+    "question": "What should I bring on race day?",
+    "answer": "Here's your checklist: swim cap (provided in race packet — mandatory), timing chip (provided — wear on wrist), goggles, swimsuit, towel, shirt (required to exit Patriots Point dock), car keys (if not being dropped off), and Vaseline for anti-chafing (also available at the start). 6-mile swimmers can bring a hydration bottle marked with their race number. Don't bring valuables or money — leave those in your car at Patriots Point.",
+    "keywords": "bring what need pack checklist gear goggles towel cap items wear vaseline"
+  },
+  {
+    "id": "wetsuit",
+    "category": "course",
+    "popRank": 4,
+    "question": "Can I wear a wetsuit?",
+    "answer": "Yes, you can wear a wetsuit, but you will NOT be eligible for prizes or awards. You can race, but you can't win.",
+    "keywords": "wetsuit wet suit neoprene trisuit legal allowed warm"
+  },
+  {
+    "id": "water-temp",
+    "category": "safety",
+    "popRank": 5,
+    "question": "What's the water temperature usually like?",
+    "answer": "The water temperature is typically between 72–78°F. Many swimmers choose a wetsuit for comfort.",
+    "keywords": "water temperature cold warm temp degrees how cold"
+  },
+  {
+    "id": "spectator-finish",
+    "category": "spectators",
+    "popRank": 6,
+    "question": "Where can my family watch the race?",
+    "answer": "There are several great viewing spots: at Hobcaw Yacht Club to see the 2.4-mile launch, the fishing bridge at the base of the Ravenel Bridge to watch swimmers pass under, and the deck of the USS Yorktown aircraft carrier. To view from the Yorktown, you'll need to purchase a pass — these can be bought through the registration site.",
+    "keywords": "watch spectator family finish viewing see cheer where spectators"
+  },
+  {
+    "id": "results-when",
+    "category": "results",
+    "popRank": 7,
+    "question": "When are results posted?",
+    "answer": "Live results are available at the finish and posted online shortly after the swim. Check the <a href=\"https://runsignup.com/Race/Results/Overview/137504\" target=\"_blank\" rel=\"noopener\">results page</a> for times and standings.",
+    "keywords": "results time posted when finish standings live times my time"
+  },
+  {
+    "id": "register",
+    "category": "registration",
+    "popRank": 8,
+    "question": "How do I register for the Lowcountry Splash?",
+    "answer": "Registration is handled online through RunSignUp. <a href=\"https://runsignup.com/Race/SC/MountPleasant/LowcountrySplash\" target=\"_blank\" rel=\"noopener\">Open the registration page</a>, pick your distance, and you'll get a confirmation email. Note: there is no race day registration, so make sure to sign up ahead of time. Registration closes June 12, 2026 at 11:59 PM EDT.",
+    "keywords": "register sign up signup enter entry how runsignup registration enroll"
+  },
+  {
+    "id": "race-date",
+    "category": "raceday",
+    "question": "When is the Lowcountry Splash?",
+    "answer": "The 2026 Lowcountry Splash is on Saturday, June 13, 2026. The race is held annually in May or June, timed with the tides.",
+    "keywords": "when date what day when is it race day race date"
+  },
+  {
+    "id": "schedule",
+    "category": "raceday",
+    "question": "What's the race day schedule?",
+    "answer": "Race day starts early! The first shuttle to Daniel Island (6-mile) departs Patriots Point at 5:45 AM. The 6-mile race starts at 7:30 AM EDT and the 2.4-mile starts at 7:50 AM EDT. Check-in opens at 6:00 AM for the 6-mile and 6:20 AM for the 2.4-mile. The after party begins at 9:30 AM at 1341 Old Georgetown Rd, Mt Pleasant.",
+    "keywords": "schedule timeline what time start time when does it start"
+  },
+  {
+    "id": "packet-pickup",
+    "category": "raceday",
+    "question": "Where and when is packet pickup?",
+    "answer": "Friday before the race (June 12): Noon–7 PM at 1341 Old Georgetown Rd, Suite C, Mt Pleasant, SC. We strongly encourage Friday pickup to avoid congestion race morning. If you can't make it Friday, your packet will be available at your start location on race day — Hobcaw Yacht Club for 2.4 mile, and under the 526 Wando Bridge for 6 mile.",
+    "keywords": "packet pickup pick up bib race packet check in where when friday"
+  },
+  {
+    "id": "packet-patriots",
+    "category": "raceday",
+    "question": "Can I pick up my packet at Patriots Point?",
+    "answer": "No. Packet pickup is either on Friday at 1341 Old Georgetown Rd, Suite C, or on race morning at your start location (Hobcaw Yacht Club for 2.4 mile, Daniel Island for 6 mile).",
+    "keywords": "packet patriots point pickup pick up at patriots"
+  },
+  {
+    "id": "checkin",
+    "category": "raceday",
+    "question": "Where is check-in on race morning?",
+    "answer": "Check-in is at your start location — Hobcaw Yacht Club for 2.4-mile swimmers and under the I-526 Wando Bridge on Daniel Island for 6-mile swimmers. Check-in opens at 6:00 AM for the 6-mile and 6:20 AM for the 2.4-mile.",
+    "keywords": "check in check-in registration desk where morning"
+  },
+  {
+    "id": "bag-check",
+    "category": "raceday",
+    "question": "What happens to my belongings during the race?",
+    "answer": "You'll receive a drawstring bag with your registration. Put all your belongings in it at the start — it will be loaded up and transported to the finish by volunteers. Everything must fit in the bag. Make sure to pack a shirt (required to exit the Patriots Point dock).",
+    "keywords": "bag check gear belongings storage leave bag stuff drawstring personal items"
+  },
+  {
+    "id": "vaseline",
+    "category": "raceday",
+    "question": "Do I need Vaseline or anti-chafe?",
+    "answer": "Yes! Vaseline is provided at the start, but trust us — lube up everything to prevent chafing. You'll thank us later.",
+    "keywords": "vaseline chafing lube chafe anti-chafe"
+  },
+  {
+    "id": "after-party",
+    "category": "raceday",
+    "question": "Is there an after party?",
+    "answer": "Yes! The after party and awards ceremony starts at 9:30 AM at 1341 Old Georgetown Rd, Mt Pleasant.",
+    "keywords": "after party afterparty awards ceremony celebration food post-race"
+  },
+  {
+    "id": "body-marking",
+    "category": "raceday",
+    "question": "How does body marking work?",
+    "answer": "You'll be marked with your race number at the start location (Hobcaw or Daniel Island). Swimmers are marked on the left arm and left upper back near the shoulder blade.",
+    "keywords": "body marking number marked marking body mark"
+  },
+  {
+    "id": "warmup",
+    "category": "raceday",
+    "question": "Is there a warm-up area?",
+    "answer": "No, there are no warm-up possibilities for either the 2.4-mile or 6-mile swims.",
+    "keywords": "warm up warmup practice warm-up"
+  },
+  {
+    "id": "hydration",
+    "category": "raceday",
+    "question": "Can I bring hydration for the 6-mile swim?",
+    "answer": "Yes! 6-mile swimmers can bring a bottle of their preferred hydration beverage to the start and give it to a race official. The bottle must be clearly marked with your race number. It will be delivered to you by boat at roughly 2.5 miles into the swim. Water is also provided at multiple locations along both courses.",
+    "keywords": "hydration water drink bottle 6 mile water"
+  },
+  {
+    "id": "6mi-start",
+    "category": "raceday",
+    "question": "What time does the 6-mile start?",
+    "answer": "The 6-mile swim starts at 7:30 AM EDT. Swimmers enter the water one at a time through a head count.",
+    "keywords": "6 mile start six mile start when does 6 mile start 6-mile"
+  },
+  {
+    "id": "24mi-start",
+    "category": "raceday",
+    "question": "What time does the 2.4-mile start?",
+    "answer": "The 2.4-mile start begins at 7:50 AM EDT from Hobcaw Yacht Club. Swimmers enter one at a time, about 5 seconds apart.",
+    "keywords": "2.4 mile start two mile start when does 2.4 start 2.4-mile"
+  },
+  {
+    "id": "music",
+    "category": "raceday",
+    "question": "Is there music at the start?",
+    "answer": "Yes, there will be music, sponsor announcements, and race information at both start locations.",
+    "keywords": "music dj announcements speaker"
+  },
+  {
+    "id": "water-on-course",
+    "category": "raceday",
+    "question": "Is there water on the course?",
+    "answer": "Yes, water is provided at multiple locations along both the 6-mile and 2.4-mile courses.",
+    "keywords": "water on course water stops hydration on course drink during race"
+  },
+  {
+    "id": "shuttle",
+    "category": "raceday",
+    "question": "How do I get to the start?",
+    "answer": "Shuttle buses run from Patriots Point to both start locations. For the 6-mile: first shuttle departs at 5:45 AM, last shuttle at 6:30 AM. For the 2.4-mile: first shuttle departs around 6:20 AM, last shuttle at 7:15 AM. Locals are encouraged to get someone to drop them off at the start instead.",
+    "keywords": "shuttle bus transportation how to get there ride to start transport"
+  },
+  {
+    "id": "drop-off",
+    "category": "raceday",
+    "question": "Can I be dropped off at the start?",
+    "answer": "Yes, locals are encouraged to have someone drop them off at the start. If you're being dropped off at Daniel Island (6-mile) instead of taking the shuttle, you must notify the organizers in advance — you can indicate this during registration or email lowcountrysplash@gmail.com.",
+    "keywords": "drop off dropped off drive to start daniel island parking hobcaw parking"
+  },
+  {
+    "id": "shuttle-back",
+    "category": "raceday",
+    "question": "Is there a shuttle back after the race?",
+    "answer": "No. There is no shuttle service or other transportation back to Hobcaw Yacht Club or Daniel Island after the race. Your car should be at Patriots Point where you'll finish.",
+    "keywords": "shuttle back return ride back get back to car"
+  },
+  {
+    "id": "parking-fee",
+    "category": "raceday",
+    "question": "How much is parking?",
+    "answer": "There is a parking fee per car at Patriots Point, managed by Palmetto Parking. This is the museum's policy, not the Lowcountry Splash's decision. Bring cash.",
+    "keywords": "parking fee parking cost how much parking"
+  },
+  {
+    "id": "distance",
+    "category": "course",
+    "question": "How far is the swim?",
+    "answer": "There are two distances: 2.4 miles and 6 miles. The 2.4-mile distance is the same as an IronMan Triathlon swim.",
+    "keywords": "distance how far how long miles length short course"
+  },
+  {
+    "id": "start-location",
+    "category": "course",
+    "question": "Where does the race start?",
+    "answer": "The 6-mile swim starts directly under the I-526 Wando River Bridge on Daniel Island. The 2.4-mile swim starts at Hobcaw Yacht Club. Both are wet starts — swimmers enter the water and are counted through one at a time.",
+    "keywords": "start where does it start starting point start location"
+  },
+  {
+    "id": "finish-location",
+    "category": "course",
+    "question": "Where does the race finish?",
+    "answer": "Both distances finish at the Charleston Harbor Marina dock in front of the USS Yorktown at Patriots Point. You swim under a finish boom with one arm raised and tap a board hanging from the chute. If you miss the chute, your cap number serves as backup for timing.",
+    "keywords": "finish where does it end finish line finish location"
+  },
+  {
+    "id": "course-route",
+    "category": "course",
+    "question": "What's the race course like?",
+    "answer": "The 6-mile course goes from Daniel Island down the Wando River, across the shipping channel, then along the Mt Pleasant shoreline, under the Ravenel Bridge, past the USS Yorktown, and finishes at Patriots Point. The 2.4-mile course starts at Hobcaw Yacht Club and follows the same shoreline route from there. You swim between anchored boats (shore side) and 6-foot buoys (channel side).",
+    "keywords": "course route where do we swim map course map path direction"
+  },
+  {
+    "id": "tide",
+    "category": "course",
+    "question": "What's the tide situation?",
+    "answer": "The Splash takes place with a slight outgoing tide, so all swimmers get a little push in the right direction.",
+    "keywords": "tide current tides with or against"
+  },
+  {
+    "id": "channel-crossing",
+    "category": "course",
+    "question": "What's the channel crossing?",
+    "answer": "The 6-mile course includes crossing the Wando River shipping channel — this is the most technically challenging part of the race. You'll see a green buoy and turn boat indicating where to start your crossing. The outgoing current will push you farther downstream than you expect, so aim accordingly. There's a strict cutoff of 1 hour and 5 minutes from the first wave start to cross the channel.",
+    "keywords": "channel crossing crossing channel shipping channel wando crossing"
+  },
+  {
+    "id": "cutoff-times",
+    "category": "course",
+    "question": "What are the cut-off times?",
+    "answer": "6-mile channel crossing: 1 hour and 5 minutes from the first wave start. 6-mile overall finish: 2 hours and 40 minutes. 2.4-mile overall finish: 2 hours and 20 minutes. If you're slower than the cutoff, you will be pulled from the water.",
+    "keywords": "cutoff cut-off time limit maximum time too slow pulled"
+  },
+  {
+    "id": "moorings",
+    "category": "course",
+    "question": "What about the Daniel Island Yacht Club moorings?",
+    "answer": "6-mile swimmers will pass through the Daniel Island Yacht Club moorings field early in the race. You'll need to keep your head up to navigate this area safely.",
+    "keywords": "moorings mooring field daniel island yacht club heads up"
+  },
+  {
+    "id": "course-marking",
+    "category": "course",
+    "question": "How do I follow the course?",
+    "answer": "The course is marked with 6-foot tall buoys every quarter mile on the channel side and anchored boats on the shore side. Swim between the boats and the buoys to stay on course. Be aware that there are other buoys, docks, and markers in the water that are NOT related to the race.",
+    "keywords": "marked buoys lost direction navigation course markers follow"
+  },
+  {
+    "id": "timing-chip",
+    "category": "course",
+    "question": "How does the timing chip work?",
+    "answer": "Wear it on your wrist. It registers your individual start time when you enter the water and your finish time when you cross the boom.",
+    "keywords": "timing chip timed clock how time measured wrist chip"
+  },
+  {
+    "id": "finish-boom",
+    "category": "course",
+    "question": "What is the finish boom?",
+    "answer": "The finish line is a floating dock. Swim under the boom with one arm raised and tap the hanging board. If you miss the chute, your cap number serves as backup.",
+    "keywords": "finish boom boom finish chute tap board how to finish"
+  },
+  {
+    "id": "ironman-comparison",
+    "category": "course",
+    "question": "How far is the 2.4-mile compared to a triathlon?",
+    "answer": "The 2.4-mile distance is the same as the IronMan Triathlon swim.",
+    "keywords": "ironman iron man triathlon 2.4 comparison how far compared"
+  },
+  {
+    "id": "channel-strategy",
+    "category": "course",
+    "question": "What's the channel crossing strategy?",
+    "answer": "At the green buoy where the turn boat is stationed, start your crossing. The current is outgoing and will push you farther downstream than you expect. Use the crane at the SPA terminal (furthest right) as a visual reference.",
+    "keywords": "channel strategy crossing strategy crane spa terminal visual reference"
+  },
+  {
+    "id": "point-to-point",
+    "category": "course",
+    "question": "Is it a point-to-point or loop course?",
+    "answer": "It's a point-to-point swim through Charleston Harbor, finishing at the Charleston Harbor Marina dock at Patriots Point.",
+    "keywords": "point to point loop route shape direction"
+  },
+  {
+    "id": "fins-equipment",
+    "category": "course",
+    "question": "Can I use fins, snorkels, or flotation devices?",
+    "answer": "Flotation devices, snorkels, and fins are permitted but disqualify you from awards. The only gear eligible for awards is: goggles/mask, nose clip, ear plugs, swimsuit, and the provided swim cap.",
+    "keywords": "fins snorkel flotation equipment flippers pull buoy"
+  },
+  {
+    "id": "swim-cap",
+    "category": "course",
+    "question": "Do I have to wear the swim cap?",
+    "answer": "Yes — the swim cap provided in your race packet is MANDATORY. You must wear it for the entire swim. If you cross the finish line without it, you'll be disqualified. If your cap comes off, put it back on. If it breaks, tuck it inside your suit until after you finish.",
+    "keywords": "swim cap cap hat must wear cap cap rules swimming cap"
+  },
+  {
+    "id": "swimsuit-rules",
+    "category": "course",
+    "question": "What can I wear?",
+    "answer": "The Splash follows USA Swimming rules on swimsuits for award eligibility. If you're swimming for fun and don't care about awards, you can wear anything you want. Technical suits and wetsuits are allowed but disqualify you from winning awards.",
+    "keywords": "swimsuit suit what to wear tech suit technical suit"
+  },
+  {
+    "id": "personal-escort",
+    "category": "course",
+    "question": "Can I have a personal escort?",
+    "answer": "No. Personal escorts are not permitted on the race course. Race officials' primary concern is swimmer safety, and they reserve the right to disqualify individuals who have personal escorts.",
+    "keywords": "personal escort kayak support personal support someone swim with me"
+  },
+  {
+    "id": "rest-during-race",
+    "category": "course",
+    "question": "Can I rest during the race?",
+    "answer": "Yes. You may rest at a safety vessel and then continue the race. However, you must complete the race under your own power.",
+    "keywords": "rest stop take a break hold on tired"
+  },
+  {
+    "id": "stand-on-bottom",
+    "category": "course",
+    "question": "Can I stand on the bottom?",
+    "answer": "Yes, standing on the bottom is allowed, but you cannot walk or jump. It's generally safer not to stand.",
+    "keywords": "stand standing touch bottom walk walking feet on bottom"
+  },
+  {
+    "id": "cap-breaks",
+    "category": "course",
+    "question": "What if my swim cap breaks?",
+    "answer": "Tuck it inside your suit until after you finish. You must have it when you cross the finish line.",
+    "keywords": "cap breaks cap broke swim cap broke lost cap"
+  },
+  {
+    "id": "safety-measures",
+    "category": "safety",
+    "question": "What safety measures are in place?",
+    "answer": "The US Coast Guard, Sullivan's Island Fire & Rescue, and the Town of Mount Pleasant monitor the course. There's a full fleet of kayakers, jet skis, and safety boats patrolling throughout. There are 6-foot buoys every quarter mile and anchored boats marking the course. First aid is available at the start, finish, and along the course.",
+    "keywords": "safety safe safety plan rescue emergency"
+  },
+  {
+    "id": "cant-finish",
+    "category": "safety",
+    "question": "What if I can't finish the race?",
+    "answer": "If you need to stop, attract the attention of safety personnel (kayakers, boats, jet skis). They can assist you to an anchored boat. You can rest at a safety vessel and continue if you want. If you drop out entirely, you MUST report to a race official AND the timing officials at the finish or start with your name and race number — this is critical for accounting for all swimmers.",
+    "keywords": "drop out quit can't finish stop swimming give up pull out"
+  },
+  {
+    "id": "air-horn",
+    "category": "safety",
+    "question": "What does an air horn mean?",
+    "answer": "If air horns are sounded repeatedly, GET OUT OF THE WATER IMMEDIATELY. This signals an emergency. Also, if a kayaker blows a whistle near you, stop swimming and give them your attention — you may be off course or in danger.",
+    "keywords": "air horn emergency signal whistle horn get out"
+  },
+  {
+    "id": "weather",
+    "category": "safety",
+    "question": "What happens if the weather is bad?",
+    "answer": "The Splash takes place rain or shine unless conditions are determined to be dangerous. This decision is made race weekend based on safety concerns and recommendations of local authorities. The race can be delayed briefly for conditions like lightning, but there is a time deadline from local municipalities. If the race is cancelled, there are no refunds. The 2005 Splash was cancelled race day morning due to inclement weather — the only cancellation in the event's history.",
+    "keywords": "weather rain storm cancel delay conditions bad wind lightning cancelled canceled inclement"
+  },
+  {
+    "id": "slow-swimmer",
+    "category": "safety",
+    "question": "Do I need to be a fast swimmer?",
+    "answer": "No — there's a generous time cutoff and support all along the course. The 2.4-mile cutoff is 2 hours and 20 minutes, and the 6-mile cutoff is 2 hours and 40 minutes. Plenty of first-timers and steady swimmers take part each year.",
+    "keywords": "slow fast beginner first time cutoff pace able"
+  },
+  {
+    "id": "yorktown-pass",
+    "category": "spectators",
+    "question": "How do I get a pass to watch from the Yorktown?",
+    "answer": "Passes to view the race from the USS Yorktown deck can be purchased through the active registration site on RunSignUp.",
+    "keywords": "yorktown pass yorktown ticket watch from yorktown carrier"
+  },
+  {
+    "id": "family-friendly",
+    "category": "spectators",
+    "question": "Is this a good event for kids and families?",
+    "answer": "Absolutely — it's a family event at heart with the after party, awards, refreshments, and plenty of room to cheer at the finish. The after party starts at 9:30 AM at 1341 Old Georgetown Rd, Mt Pleasant.",
+    "keywords": "family kids children good fun friendly bring"
+  },
+  {
+    "id": "timing",
+    "category": "results",
+    "question": "How is the swim timed?",
+    "answer": "Every swimmer wears a timing chip on the wrist. It registers your individual start time when you enter the water and your finish time when you cross the boom.",
+    "keywords": "timing chip timed clock how time measured"
+  },
+  {
+    "id": "awards",
+    "category": "results",
+    "question": "What awards are given?",
+    "answer": "Top 3 Male and Female Overall for each distance. Age group awards for: Under 15, 15–19, 20–24, 25–29, 30–34, 35–39, 40–44, 45–49, 50–54, 55–59, 60–64, 65–69, and 70+. No duplicate awards — you can only win in one category.",
+    "keywords": "awards prizes medals age group win winner trophy trophies"
+  },
+  {
+    "id": "teams",
+    "category": "results",
+    "question": "How does the team competition work?",
+    "answer": "For the 2.4-mile: teams of 10 or more swimmers (fastest 10 combined times count). For the 6-mile: teams of 5 or more swimmers (fastest 5 combined times count). Teams can be from a club, masters team, or any selected group. Make sure all team members register with the same team name during registration.",
+    "keywords": "team team competition team race club masters teams group"
+  },
+  {
+    "id": "cost",
+    "category": "registration",
+    "question": "What does it cost to enter?",
+    "answer": "Registration is $100 per swim for both the 2.4-mile and 6-mile distances. Your entry includes a t-shirt, drawstring bag, swim cap, entry to the after party, and eligibility for awards. <a href=\"https://runsignup.com/Race/SC/MountPleasant/LowcountrySplash\" target=\"_blank\" rel=\"noopener\">See the registration page</a> for details.",
+    "keywords": "cost price fee how much money pay expensive entry fee"
+  },
+  {
+    "id": "day-of-register",
+    "category": "registration",
+    "question": "Can I register on race day?",
+    "answer": "No, there is no race day registration. Registration closes June 12, 2026 at 11:59 PM EDT. We encourage you to register early.",
+    "keywords": "day of late last minute walk up race day register"
+  },
+  {
+    "id": "refund",
+    "category": "registration",
+    "question": "What is the refund policy?",
+    "answer": "Partial refunds are available up until the week of the event. During race week, no refunds will be issued. If the race is cancelled due to dangerous conditions, inclement weather, or other unforeseen circumstances, entry fees are non-refundable. All fees collected are used to develop and produce the event. See the <a href=\"https://runsignup.com/Race/137504/RefundPolicy\" target=\"_blank\" rel=\"noopener\">full refund policy</a>.",
+    "keywords": "refund cancel cancellation money back can't make it"
+  },
+  {
+    "id": "entry-includes",
+    "category": "registration",
+    "question": "What's included with registration?",
+    "answer": "Your registration fee includes a t-shirt, drawstring bag, swim cap, entry to the after party, and eligibility for awards.",
+    "keywords": "included what do i get t-shirt shirt swag finisher"
+  },
+  {
+    "id": "towel",
+    "category": "registration",
+    "question": "Can I get a Lowcountry Splash towel?",
+    "answer": "Yes! You can pre-order towels online when you register, or pick one up at packet pickup or on race day.",
+    "keywords": "towel towels buy towel order towel"
+  },
+  {
+    "id": "age-minimum",
+    "category": "registration",
+    "question": "Is there an age minimum to swim?",
+    "answer": "Participants range from ages 10 to 95. Younger year-round swimmers will need a letter from their coach stating that they can swim the distance (2.4 miles or 6 miles).",
+    "keywords": "age minimum young kids children old how old youngest"
+  },
+  {
+    "id": "volunteer",
+    "category": "volunteering",
+    "question": "How can I volunteer?",
+    "answer": "We'd love your help! Kayakers and on-shore volunteers make the day run. <a href=\"https://runsignup.com/Race/Volunteer/SC/MountPleasant/LowcountrySplash\" target=\"_blank\" rel=\"noopener\">Sign up to volunteer through RunSignUp</a>.",
+    "keywords": "volunteer help sign up assist work give back volunteering help out"
+  },
+  {
+    "id": "volunteer-kayak",
+    "category": "volunteering",
+    "question": "Do I need my own kayak to help on the water?",
+    "answer": "Bringing your own boat is ideal, but reach out to the team — they sometimes coordinate loaners. Contact Mirjam at lowcountrysplash@gmail.com.",
+    "keywords": "kayak boat paddle water volunteer own equipment"
+  },
+  {
+    "id": "sponsor",
+    "category": "sponsorship",
+    "question": "How can my business sponsor the Splash?",
+    "answer": "We'd love to have you! Sponsorships support LAPS and put your name in front of the whole event. Contact Emily Murray at <a href=\"mailto:director@sclaps.com\">director@sclaps.com</a> or call 704-575-7525 to talk through options.",
+    "keywords": "sponsor business sponsorship partner advertise support brand"
+  },
+  {
+    "id": "what-is-laps",
+    "category": "sponsorship",
+    "question": "What is LAPS?",
+    "answer": "LAPS stands for Lowcountry Aquatic Project Swimming — a local nonprofit providing free swim lessons to underserved communities in the Charleston area. Proceeds from the Splash benefit LAPS. <a href=\"https://sclaps.com\" target=\"_blank\" rel=\"noopener\">Learn more about LAPS</a>.",
+    "keywords": "laps what is cause charity beneficiary mission lowcountry aquatic swim lessons nonprofit"
+  },
+  {
+    "id": "logan-foundation",
+    "category": "sponsorship",
+    "question": "What is the Logan Rutledge Children's Foundation?",
+    "answer": "The foundation was established in May 2002 in memory of Logan Jennings Rutledge (July 30 – August 26, 2002). Since its beginning, it has supported the Neonatal Intensive Care Unit at MUSC and made numerous contributions to assist individual children in need. Nearly $200,000 has been raised through the Splash.",
+    "keywords": "logan logan foundation logan rutledge nicu musc children's foundation memorial"
+  },
+  {
+    "id": "charity",
+    "category": "sponsorship",
+    "question": "Is this a charity event?",
+    "answer": "Yes! Proceeds benefit LAPS (Lowcountry Aquatic Project Swimming), a local nonprofit providing free swim lessons to underserved communities in the Charleston area. The event also supports the Logan Rutledge Children's Foundation, which has donated nearly $200,000 to support the NICU at MUSC. <a href=\"https://sclaps.com/donate-mojave\" target=\"_blank\" rel=\"noopener\">Donate to LAPS</a>.",
+    "keywords": "charity nonprofit non-profit donate donation cause mission"
+  },
+  {
+    "id": "sponsor-contact",
+    "category": "sponsorship",
+    "question": "Who do I contact about sponsorship?",
+    "answer": "Emily Murray leads sponsorship and LAPS — reach out at <a href=\"mailto:director@sclaps.com\">director@sclaps.com</a> or call 704-575-7525.",
+    "keywords": "contact sponsor who emily murray email reach"
+  },
+  {
+    "id": "history",
+    "category": "sponsorship",
+    "question": "How long has the Splash been going?",
+    "answer": "The Lowcountry Splash was founded in 1998. It started at Trophy Lakes on Johns Island, then moved to Charleston Harbor in 2001. The 5-mile distance was added in 2013 and later extended to 6 miles. The Splash has been running for over 25 years, drawing swimmers from 30+ states and 5 countries.",
+    "keywords": "history how long when did it start origin founded how old"
+  },
+  {
+    "id": "where-is-it",
+    "category": "raceday",
+    "question": "Where is the Lowcountry Splash?",
+    "answer": "The Lowcountry Splash takes place in the Wando River and Charleston Harbor in Mount Pleasant, South Carolina. The finish is at Patriots Point, in front of the USS Yorktown aircraft carrier.",
+    "keywords": "where location charleston mount pleasant"
+  },
+  {
+    "id": "participants",
+    "category": "sponsorship",
+    "question": "How many people participate?",
+    "answer": "The Splash draws 700+ swimmers annually from 30+ states and 5 countries, plus 200–300 spectators.",
+    "keywords": "how many participants how big attendance swimmers"
+  },
+  {
+    "id": "ravenel-bridge",
+    "category": "course",
+    "question": "What bridge do we swim under?",
+    "answer": "The Arthur Ravenel Jr. Bridge — 1,005 feet of cable-stayed engineering. Every swimmer passes beneath it.",
+    "keywords": "ravenel bridge what bridge cable stayed"
+  },
+  {
+    "id": "yorktown",
+    "category": "course",
+    "question": "What is the USS Yorktown?",
+    "answer": "The USS Yorktown is a World War II aircraft carrier permanently docked at Patriots Point in Mount Pleasant. The race finish is directly in front of it.",
+    "keywords": "yorktown aircraft carrier what is yorktown ship"
+  },
+  {
+    "id": "after-party-location",
+    "category": "raceday",
+    "question": "Where is the after party?",
+    "answer": "1341 Old Georgetown Rd, Mt. Pleasant. Starts at 9:30 AM. Awards, food, and stories.",
+    "keywords": "after party location party where awards where post race food"
+  },
+  {
+    "id": "cancelled-history",
+    "category": "safety",
+    "question": "Has the race ever been cancelled?",
+    "answer": "Only once — the 2005 Splash was cancelled on race day morning due to inclement weather. It's the only cancellation in the event's 25+ year history.",
+    "keywords": "cancelled canceled ever cancelled cancellation history 2005"
+  },
+  {
+    "id": "hotel",
+    "category": "raceday",
+    "question": "Where should I stay?",
+    "answer": "Mount Pleasant and downtown Charleston both have plenty of great hotel options. Mount Pleasant is closest to the race — look for hotels along the Isle of Palms Connector or in the Patriots Point area.",
+    "keywords": "hotel stay accommodation lodging where to stay motel hotels"
+  },
+  {
+    "id": "contact",
+    "category": "registration",
+    "question": "How do I contact the Lowcountry Splash?",
+    "answer": "For general inquiries: Mirjam Rutledge at <a href=\"tel:+18436429232\">843-642-9232</a> or <a href=\"mailto:lowcountrysplash@gmail.com\">lowcountrysplash@gmail.com</a>. For sponsorship and donations: Emily Murray at <a href=\"tel:+17045757525\">704-575-7525</a> or <a href=\"mailto:director@sclaps.com\">director@sclaps.com</a>.",
+    "keywords": "contact phone email reach questions help"
+  }
+]
